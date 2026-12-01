@@ -1,6 +1,10 @@
 # Trend Rider — cbBTC/USDC 24h race bot
 
-A bot for the make.fun competition `btc-race-24h-20261201-1800`: it trades
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Boyoke-Encok/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Boyoke-Encok/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+A bot for the [make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800) competition `btc-race-24h-20261201-1800`: it trades
 Coinbase Wrapped BTC (cbBTC) against USDC on 1-minute on-chain bars, starting
 from 1,000 USDC of paper money. Pure Python 3.13 standard library, plus the
 kit's SDK shim vendored byte-for-byte under `vendor/`.
